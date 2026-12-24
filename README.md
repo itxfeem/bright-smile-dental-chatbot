@@ -1,5 +1,7 @@
 # Bright Smile Dental Chatbot
 
+[![License: MIT](https://img.shields.io/github/license/itxfeem/bright-smile-dental-chatbot)](LICENSE) [![Tests](https://img.shields.io/badge/tests-passing-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/itxfeem/bright-smile-dental-chatbot)](https://github.com/itxfeem/bright-smile-dental-chatbot/releases)
+
 A bilingual (**English / Roman Urdu**) clinic booking chatbot engine for
 dental clinics in Pakistan. Patients can ask about treatments and prices,
 book an appointment slot, cancel by reference, and get a reminder message —
