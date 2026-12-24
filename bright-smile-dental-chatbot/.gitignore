@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Test / coverage output
+.coverage
+htmlcov/
+
+# Exported lead inboxes (patient data - never commit)
+leads.json
+leads.csv
+*.leads.json
+*.leads.csv
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets / local config
+.env
+*.local
